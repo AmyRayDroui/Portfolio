@@ -1,22 +1,23 @@
 {
   "files": {
-    "main.css": "/Portfolio/static/css/main.1b2614b8.css",
-    "main.js": "/Portfolio/static/js/main.80c92791.js",
+    "main.css": "/Portfolio/static/css/main.76b1e6c5.css",
+    "main.js": "/Portfolio/static/js/main.dd2f02bb.js",
     "static/js/787.28cb0dcd.chunk.js": "/Portfolio/static/js/787.28cb0dcd.chunk.js",
     "static/media/galaxy_banner.png": "/Portfolio/static/media/galaxy_banner.a52eb96b39b56cfc7c03.png",
     "static/media/family-protection-longer.png": "/Portfolio/static/media/family-protection-longer.214aebd0cfb07de2df75.png",
     "static/media/around-us-longer.png": "/Portfolio/static/media/around-us-longer.51eb45d29f34ccaec8ca.png",
     "static/media/news-explorer-longer.png": "/Portfolio/static/media/news-explorer-longer.820a98482c764b1586b0.png",
-    "static/media/Amy.png": "/Portfolio/static/media/Amy.b5330d9cc135fa506c00.png",
-    "static/media/experience_3.png": "/Portfolio/static/media/experience_3.7ac8f0c6ee155e2ec0b3.png",
+    "static/media/Amy.jpg": "/Portfolio/static/media/Amy.4f17761156807073db58.jpg",
+    "static/media/experience.png": "/Portfolio/static/media/experience.7ac8f0c6ee155e2ec0b3.png",
+    "static/media/maris.svg": "/Portfolio/static/media/maris.5baed82f0c514f407e358da7bbe2ebc8.svg",
     "index.html": "/Portfolio/index.html",
     "static/media/github-icon.svg": "/Portfolio/static/media/github-icon.d845a39373ea05a611b91d3bd94fc498.svg",
-    "main.1b2614b8.css.map": "/Portfolio/static/css/main.1b2614b8.css.map",
-    "main.80c92791.js.map": "/Portfolio/static/js/main.80c92791.js.map",
+    "main.76b1e6c5.css.map": "/Portfolio/static/css/main.76b1e6c5.css.map",
+    "main.dd2f02bb.js.map": "/Portfolio/static/js/main.dd2f02bb.js.map",
     "787.28cb0dcd.chunk.js.map": "/Portfolio/static/js/787.28cb0dcd.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.1b2614b8.css",
-    "static/js/main.80c92791.js"
+    "static/css/main.76b1e6c5.css",
+    "static/js/main.dd2f02bb.js"
   ]
 }

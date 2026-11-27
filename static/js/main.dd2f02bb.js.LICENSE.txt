@@ -4,25 +4,6 @@
 	http://jedwatson.github.io/classnames
 */
 
-/*!
-      * fullPage 4.0.19
-      * https://github.com/alvarotrigo/fullPage.js
-      *
-      * @license GPLv3 for open source use only
-      * or Fullpage Commercial License for commercial use
-      * http://alvarotrigo.com/fullPage/pricing/
-      *
-      * Copyright (C) 2018 http://alvarotrigo.com/fullPage/ - A project by Alvaro Trigo
-      */
-
-/*!
- * @fullpage/react-fullpage 0.1.38
- * https://github.com/alvarotrigo/react-fullpage
- * @license https://github.com/alvarotrigo/react-fullpage#license
- *
- * Copyright (C) 2018 alvarotrigo.com - A project by Alvaro Trigo & Michael Walker
- */
-
 /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */
 
 /**
