@@ -4,13 +4,11 @@ import Banner from "../banner/banner";
 import Experience from "../experience/experience";
 import Portfolio from "../portfolio/portfolio";
 import SideLinks from "../side-links";
-import useWindowSize from "../../utils/hooks";
 
 const lgScreen: number = 1024;
 const lgScreenHeight: number = 920;
 
 export default function Home() {
-  const size = useWindowSize();
   const [screenSize, getDimension] = useState({
     dynamicWidth: typeof window !== "undefined" ? window.innerWidth : lgScreen,
     dynamicHeight:

@@ -1,4 +1,4 @@
-export const Logo = ({}: {}) => {
+export const Logo = () => {
   const initialOffset = 0.7;
 
   return (

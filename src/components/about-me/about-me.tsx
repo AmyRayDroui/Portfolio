@@ -7,6 +7,7 @@ export default function AboutMe() {
       <WrapperLarge className="grid-rev-rows-1fr-auto lg:grid-cols-auto-1fr gap-x-8 h-full min-h-[60vh] text-left text-light pb-16 max-h-screen py-28">
         <img
           src={profilePic}
+          alt="Amy Ray Droui"
           className="rounded-full object-contain self-center max-h-[50vw] lg:max-h-[350px] lg:min-h-[200px] lg:min-w-[200px]"
         />
         <div className="grid grid-flow-rows lg:gap-y-8 h-full">
@@ -31,7 +32,7 @@ export default function AboutMe() {
               href="https://drive.google.com/file/d/1Q3B7ORFV4_AblPYAhDAoUWWRYxlCDnKY/view?usp=sharing"
               target="_blank"
               type="application/pdf"
-              rel="alternate"
+              rel="noreferrer"
               media="print"
               className="mt-6 text-md lg:text-xl w-max"
             >
