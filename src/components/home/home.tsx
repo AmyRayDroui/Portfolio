@@ -5,7 +5,6 @@ import Experience from "../experience/experience";
 import Portfolio from "../portfolio/portfolio";
 import SideLinks from "../side-links";
 import useWindowSize from "../../utils/hooks";
-import HomeFullpage from "./home-fullpage";
 
 const lgScreen: number = 1024;
 const lgScreenHeight: number = 920;
@@ -39,10 +38,8 @@ export default function Home() {
 
   return (
     <>
-      {size.width > 1024 && size.height > 920 && <HomeFullpage />}
-
-      <div className="h-full w-screen lg:hidden short:!block">
-        <div className="bg-bgDark bg-cover bg-bottom text-light w-full">
+      <div className="h-full w-screen short:!block">
+        <div className="bg-bgDark bg-cover bg-bottom text-light w-full h-screen relative">
           <Banner />
         </div>
         <div className="bg-gradient-to-b	from-bgDark to-purple">

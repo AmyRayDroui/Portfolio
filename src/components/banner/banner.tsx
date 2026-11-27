@@ -1,27 +1,32 @@
 import { WrapperLarge } from "../wrappers";
+import { Logo } from "../common/logo";
+import galaxyBanner from "../../images/bg/galaxy_banner.png";
 
 export default function Banner() {
   return (
-    <>
-      <div className="before:w-full h-min short:before:!h-min lg:before:h-full before:opacity-50 before:bg-[#0e0613] before:absolute before:top-0 before:left-0 after:-z-1">
-        <WrapperLarge className="h-full grid-flow-row items-center content-center gap-y-6 text-left lg:absolute short:!static top-0 z-1">
-          <h1 className="text-3xl md:text-6xl lg:text-8xl font-bold w-max ">
-            Hello,
-            <br />
-            I'm Amy,
-            <br />A web developer
-          </h1>
-          <p className="md:text-2xl">Front End + Back End</p>
-          {/*<div className="dot absolute top-52 left-96 h-1 w-1 bg-gray rounded-full"></div>*/}
-        </WrapperLarge>
-      </div>
-      <section className="hidden lg:block !short:hidden">
+    <div className="relative isolate h-full overflow-hidden before:absolute before:inset-0 before:z-10 before:bg-[#0e0613] before:opacity-50">
+      <section className="relative z-20  lg:block ">
         <span className="star"></span>
         <span className="star"></span>
         <span className="star"></span>
         <span className="star"></span>
         <span className="star"></span>
       </section>
+      <img
+        src={galaxyBanner}
+        alt=""
+        className="absolute inset-0 z-0 h-full w-full object-cover"
+      />
+      <div className="relative z-20 h-full lg:h-full">
+        <WrapperLarge className="relative -top-6 h-full grid-flow-row items-center content-center gap-y-6 text-left bg-transparent">
+          <h1 className="text-3xl md:text-6xl lg:text-8xl font-semibold  w-max ">
+            <Logo />
+            <span className="px-2 leading-[0.7]"> Fullstack Developer</span>
+          </h1>
+          <p className="md:text-2xl px-4">Front End + Back End</p>
+        </WrapperLarge>
+      </div>
+
       <style>{`
        .star{
         position: absolute;
@@ -100,6 +105,6 @@ export default function Banner() {
         animation-duration: 3s;
     } 
       `}</style>
-    </>
+    </div>
   );
 }
