@@ -1,5 +1,5 @@
 import { WrapperLarge } from "../wrappers";
-import spaceship from "../../images/bg/experience_3.png";
+import spaceship from "../../images/bg/experience.png";
 import AppTooltip from "../app-tooltip";
 import { experienceData } from "../../utils/data";
 import { JobData } from "../../lib/interfaces";
@@ -21,7 +21,7 @@ export default function Experience() {
         </ul>
         <img
           src={spaceship}
-          className="absolute -bottom-2 left-0 h-full w-full object-fill hidden lg:block short:hidden"
+          className="absolute -bottom-2 left-0 h-full w-full object-fill"
           alt="spaceship"
         />
         <div className="lg:absolute top-[120px] -left-[40px] h-full w-5/6">

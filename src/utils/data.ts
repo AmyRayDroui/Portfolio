@@ -1,6 +1,7 @@
 import newsExplorer from "../images/projects/news-explorer-longer.png";
 import aroundUs from "../images/projects/around-us-longer.png";
 import familyProtection from "../images/projects/family-protection-longer.png";
+import marisLogo from "../images/maris.svg";
 import { cardData, JobData } from "../lib/interfaces";
 
 const cardsData: cardData[] = [
@@ -37,6 +38,31 @@ const cardsData: cardData[] = [
 
 const experienceData: JobData[] = [
   {
+    name: "Maris Data",
+    years: "2023-current",
+    position: "Fullstack Lead Application Developer",
+    description:
+      "Led the development of high demanding, high value websites, with complex maps, custom graphs, and UTM tracking used by major political entities",
+    skills: [
+      "NestJS",
+      "Next.js",
+      "AWS",
+      "GQL",
+      "Python",
+      "MongoDB",
+      "RabbitMQ",
+    ],
+    img: {
+      src: marisLogo,
+      alt: "Maris Logo",
+    },
+    className: "top-[50px] right-[70px] xl:right-[100px]",
+    id: "maris",
+    dataTooltipId: "maris-tooltip",
+    place: "top",
+    link: "https://marisdata.com/",
+  },
+  {
     name: "One Zero",
     position: "Fullstack web developer",
     description:
@@ -51,10 +77,10 @@ const experienceData: JobData[] = [
     ],
     years: "2022-2023",
     img: {
-      src: "https://onezero.co.il/logo-gif.gif",
+      src: "https://onezero.co.il/images/og-image.png",
       alt: "OneZero logo",
     },
-    className: "top-[50px] right-[90px] xl:right-[140px]",
+    className: "top-[250px] right-[350px] xl:right-[550px]",
     id: "onezero",
     dataTooltipId: "onezero-tooltip",
     link: "https://onezero.co.il/",
@@ -62,7 +88,7 @@ const experienceData: JobData[] = [
   {
     name: "Vayyar",
     years: "2021-2022",
-    position: "Fullstack web developer and data analyst",
+    position: "Fullstack web developer and Data Analyst",
     description:
       "I began by writing scripts with Python and later created a dashboard website.",
     skills: ["Python", "Pandas", "SQL", "Node.js", "Plotly"],
@@ -70,27 +96,10 @@ const experienceData: JobData[] = [
       src: "https://vayyar.com/wp-content/uploads/2022/08/vayyar-logo.png",
       alt: "Vayyar Logo",
     },
-    className: "top-[225px] right-[280px] xl:right-[350px]",
+    className: "top-[400px] right-[610px] xl:right-[710px]",
     id: "vayyar",
     dataTooltipId: "vayyar-tooltip",
     link: "https://vayyar.com/",
-  },
-  {
-    name: "Magshimim",
-    years: "2020-2021",
-    position: "Advanced Principals of Programming Teacher",
-    description:
-      "I taught an elite group of Highscoolers advanced concepts of programming in the C++ language.",
-    skills: ["C++", "SQL", "Multithreading", "SOLID", "C#"],
-    img: {
-      src: "https://rashi.org.il/wp-content/uploads/2020/11/לוגו-מגשימים-שקוף-05-3-e1611664622592.png",
-      alt: "Magshimim Logo",
-    },
-    className: "top-[400px] right-[610px] xl:right-[750px]",
-    id: "magshimim",
-    dataTooltipId: "magshimim-tooltip",
-    place: "top",
-    link: "https://www.magshimim.cyber.org.il/",
   },
 ];
 
