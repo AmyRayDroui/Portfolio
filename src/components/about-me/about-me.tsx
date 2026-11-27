@@ -1,10 +1,10 @@
 import { WrapperLarge } from "../wrappers";
-import profilePic from "../../images/Amy.png";
+import profilePic from "../../images/Amy.jpg";
 
 export default function AboutMe() {
   return (
     <>
-      <WrapperLarge className="grid-rev-rows-1fr-auto lg:grid-cols-auto-1fr gap-x-8 h-full text-left text-light pb-16 max-h-screen">
+      <WrapperLarge className="grid-rev-rows-1fr-auto lg:grid-cols-auto-1fr gap-x-8 h-full min-h-[60vh] text-left text-light pb-16 max-h-screen py-28">
         <img
           src={profilePic}
           className="rounded-full object-contain self-center max-h-[50vw] lg:max-h-[350px] lg:min-h-[200px] lg:min-w-[200px]"
@@ -16,7 +16,7 @@ export default function AboutMe() {
           <div className="text-lg lg:text-2xl h-min flex flex-col">
             <p>Hi, I'm a web developer from Haifa, Israel.</p>
             <p>
-              I have 2 years of experience working in this field as a fullstack
+              I have 5 years of experience working in this field as a fullstack
               developer.
             </p>
             <p>
@@ -28,7 +28,7 @@ export default function AboutMe() {
               things.
             </p>
             <a
-              href="https://drive.google.com/file/d/18xGuJqfewF4Os-XSGooMMIjZRvFMa0ya/view?usp=sharing"
+              href="https://drive.google.com/file/d/1Q3B7ORFV4_AblPYAhDAoUWWRYxlCDnKY/view?usp=sharing"
               target="_blank"
               type="application/pdf"
               rel="alternate"
