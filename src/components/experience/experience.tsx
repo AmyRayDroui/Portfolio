@@ -86,10 +86,10 @@ function Job({
   return (
     <>
       <div
-        className={`experience-entry lg:absolute ${data.className} transition-all duration-700 motion-reduce:transition-none ${
+        className={`experience-entry lg:absolute ${data.className} lg:transition-all lg:duration-700 motion-reduce:transition-none ${
           hasEnteredView
-            ? "translate-y-0 opacity-100"
-            : "translate-y-4 opacity-0 pointer-events-none"
+            ? "lg:translate-y-0 lg:opacity-100"
+            : "lg:translate-y-4 lg:opacity-0 lg:pointer-events-none"
         }`}
         style={revealStyle}
         data-tooltip-id={data.dataTooltipId}
@@ -100,14 +100,7 @@ function Job({
         <h4 className="text-2xl font-bold">{data.name}</h4>
         <p>{data.years}</p>
       </div>
-      <div
-        className={`experience-entry text-sm relative flex flex-col gap-y-2 lg:hidden mb-8 transition-all duration-700 motion-reduce:transition-none ${
-          hasEnteredView
-            ? "translate-y-0 opacity-100"
-            : "translate-y-4 opacity-0"
-        }`}
-        style={revealStyle}
-      >
+      <div className="text-sm relative flex flex-col gap-y-2 lg:hidden mb-8">
         <h3 className="text-2xl font-bold">{data.position}</h3>
         <p className="text-lg">{data.description}</p>
         <div>
