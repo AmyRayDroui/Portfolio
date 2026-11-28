@@ -8,7 +8,7 @@ export default function AboutMe() {
         <img
           src={profilePic}
           alt="Amy Ray Droui"
-          className="rounded-full object-contain self-center max-h-[50vw] lg:max-h-[350px] lg:min-h-[200px] lg:min-w-[200px]"
+          className="rounded-full object-contain self-center justify-self-center max-h-[40vw] lg:max-h-[300px] lg:min-h-[150px] lg:min-w-[150px] "
         />
         <div className="grid grid-flow-rows lg:gap-y-8 h-full">
           <h2 className="text-primary font-bold text-2xl md:text-4xl lg:text-6xl self-end mb-7">
@@ -34,7 +34,7 @@ export default function AboutMe() {
               type="application/pdf"
               rel="noreferrer"
               media="print"
-              className="mt-6 text-md lg:text-xl w-max"
+              className="mt-6 text-md lg:text-2xl w-max font-semibold"
             >
               ➞ link to CV
             </a>

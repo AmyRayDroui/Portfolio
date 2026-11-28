@@ -37,7 +37,7 @@ export default function Home() {
   return (
     <>
       <div className="h-full w-screen short:!block">
-        <div className="bg-bgDark bg-cover bg-bottom text-light w-full h-screen relative">
+        <div className="bg-bgDark bg-cover bg-bottom text-light w-full h-[75svh] lg:h-screen relative">
           <Banner />
         </div>
         <div className="bg-gradient-to-b	from-bgDark to-purple">

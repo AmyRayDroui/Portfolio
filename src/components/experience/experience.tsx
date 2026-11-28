@@ -44,7 +44,7 @@ export default function Experience() {
         </ul>
         <img
           src={spaceship}
-          className="absolute -bottom-2 left-0 h-full w-full object-fill"
+          className="absolute -bottom-2 left-0 hidden h-full w-full object-fill lg:block"
           alt="spaceship"
         />
         <div className="lg:absolute top-[120px] -left-[40px] h-full w-5/6">
