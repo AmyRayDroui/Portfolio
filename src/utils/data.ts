@@ -66,7 +66,7 @@ const experienceData: JobData[] = [
     name: "One Zero",
     position: "Fullstack web developer",
     description:
-      "I have built and maintained custom websites for clients remotely.",
+      "Developed and maintained multiple websites, for many clients, simultaneously",
     skills: [
       "Next.js",
       "Typescript",
@@ -90,7 +90,7 @@ const experienceData: JobData[] = [
     years: "2021-2022",
     position: "Fullstack web developer and Data Analyst",
     description:
-      "I began by writing scripts with Python and later created a dashboard website.",
+      "Realized a real-time analytics dashboard website using WebSockets and connections to BigQuery",
     skills: ["Python", "Pandas", "SQL", "Node.js", "Plotly"],
     img: {
       src: "https://vayyar.com/wp-content/uploads/2022/08/vayyar-logo.png",
