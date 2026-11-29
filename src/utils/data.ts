@@ -12,7 +12,7 @@ const cardsData: cardData[] = [
       "News Explorer allows you to search for up to date news that interests you and save them on your own personal account.",
     skills:
       "The Frontend uses React and the API is managed by Express with MongoDB",
-    link: "https://www.amyray-newsexplorer.com/",
+    link: "https://news.amyraydroui.com/",
     githubLink: "https://github.com/AmyRayDroui/news-explorer-frontend",
   },
   {
@@ -22,7 +22,7 @@ const cardsData: cardData[] = [
       "Around The US gives you the opportunity to share your beautiful photos and rate others photo too",
     skills:
       "The Frontend uses React and the API is managed by Express with MongoDB",
-    link: "https://www.amy-aroundus.com/",
+    link: "https://around.amyraydroui.com/",
     githubLink: "https://github.com/AmyRayDroui/react-around-api-full",
   },
   {
@@ -31,7 +31,7 @@ const cardsData: cardData[] = [
     description:
       "Family Protection is an example of a small business website with contact us form and about us sections. It utilizes different locals.",
     skills: "The Frontend uses Next.js connected to DatoCMS via Graphql",
-    link: "https://family-protection.herokuapp.com/",
+    link: "https://amyraydroui.com/",
     githubLink: "https://github.com/AmyRayDroui/family-protection",
   },
 ];
