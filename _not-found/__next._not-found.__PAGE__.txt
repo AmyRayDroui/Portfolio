@@ -1,0 +1,28 @@
+2:"$Sreact.fragment"
+3:"/Portfolio/_next/static/chunks/39m4d_kgweal-.js"
+4:"/Portfolio/_next/static/chunks/2uqpwgenzn__2.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+b:"/Portfolio/_next/static/chunks/2eyhlh_uzi4bv.js"
+c:I[88760,["$3","$4","$b"],"Logo"]
+d:I[22016,["$3","$4","$b"],""]
+e:I[97367,["$3","$4"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$3","$4"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3","$4"],"$14"]
+16:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"id":"main","className":"grid min-h-svh place-items-center px-4 py-12 text-center","children":["$","div",null,{"children":[["$","$Lc",null,{"className":"mx-auto mb-6 h-12 w-auto"}],["$","p",null,{"className":"caption-3 mb-4 text-coral","children":"Error 404"}],["$","h1",null,{"className":"heading-2 mx-auto max-w-[680px]","children":"This page does not exist"}],["$","p",null,{"className":"body-3 mx-auto mt-4 max-w-[480px] text-muted","children":"The link may be old or mistyped. Everything about my work is on the home page."}],["$","$Ld",null,{"href":"/","className":"button-md mt-8 inline-flex items-center gap-2 rounded-lg bg-coral px-3 py-2 text-on-coral transition duration-300 ease-brand hover:bg-coral-hover [&_svg]:size-5","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":"1em","height":"1em","fill":"currentColor","viewBox":"0 0 256 256","aria-hidden":true,"children":[false,"$undefined",["$","path",null,{"d":"M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"}]]}],"Back to home"]}]]}]}],[["$","script","script-0",{"src":"/Portfolio/_next/static/chunks/2eyhlh_uzi4bv.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$9"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#08040C"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Page not found · Amy Ray Droui"}],["$","meta","1",{"name":"description","content":"Fullstack developer with 6 years in React, Next.js, Node.js and NestJS. Lead application developer at Maris Data, building map and data heavy web products. Based in Haifa, Israel."}],["$","meta","2",{"name":"author","content":"Amy Ray Droui"}],["$","meta","3",{"name":"robots","content":"noindex"}],["$","meta","4",{"property":"og:title","content":"Amy Ray Droui · Fullstack Developer"}],["$","meta","5",{"property":"og:description","content":"I own the whole product, from the database to the dashboard. 6 years across React, Node.js, maps, data and cloud."}],["$","meta","6",{"property":"og:image","content":"https://amyraydroui.github.io/Portfolio/_next/static/media/galaxy-sm.377f05vxigdfp.jpg"}],["$","meta","7",{"property":"og:image:width","content":"1200"}],["$","meta","8",{"property":"og:image:height","content":"763"}],["$","meta","9",{"property":"og:image:alt","content":"A starry purple night sky over dark mountains"}],["$","meta","10",{"property":"og:type","content":"profile"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Amy Ray Droui · Fullstack Developer"}],["$","meta","13",{"name":"twitter:description","content":"I own the whole product, from the database to the dashboard. 6 years across React, Node.js, maps, data and cloud."}],["$","meta","14",{"name":"twitter:image","content":"https://amyraydroui.github.io/Portfolio/_next/static/media/galaxy-sm.377f05vxigdfp.jpg"}],["$","meta","15",{"name":"twitter:image:alt","content":"A starry purple night sky over dark mountains"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"763"}],["$","link","18",{"rel":"icon","href":"/Portfolio/icon.svg?icon.36v7gifcelo42.svg","sizes":"any","type":"image/svg+xml"}],["$","$L16","19",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$9"}},"u":"$@18","b":"GrZMAoMi0XpFJ3mmL1EHJ"}
+10:null
+18:true
+9:300
+9:C
+7:"$undefined"
+17:"$undefined"
+11:"$undefined"
