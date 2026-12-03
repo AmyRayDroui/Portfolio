@@ -12,7 +12,7 @@ import galaxySmall from "@/assets/galaxy-sm.jpg";
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("meta");
   return {
-    metadataBase: new URL("https://amyraydroui.github.io"),
+    metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL!),
     title: t("title"),
     description: t("description"),
     authors: [{ name: t("name") }],
