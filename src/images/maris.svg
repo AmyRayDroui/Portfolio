@@ -1,9 +1,0 @@
-<svg viewBox="0 0 250 80" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Maris Data logo">
-      <circle cx="40" cy="40" r="34" fill="none" stroke="#2E5A61" stroke-width="5"></circle>
-      <path d="M14 44 q9 -10 18 0 t18 0 t18 0" fill="none" stroke="#489392" stroke-width="5" stroke-linecap="round"></path>
-      <path d="M20 56 q7 -8 14 0 t14 0 t14 0" fill="none" stroke="#BFD8E9" stroke-width="5" stroke-linecap="round"></path>
-      <path d="M25 30 l8 -12 l8 12 z" fill="#2E5A61"></path>
-      <path d="M39 30 l6 -9 l6 9 z" fill="#489392"></path>
-      <text x="90" y="42" font-family="Sora, sans-serif" font-size="30" font-weight="700" fill="#2E5A61" letter-spacing="1">MARIS</text>
-      <text x="91" y="66" font-family="Sora, sans-serif" font-size="19" font-weight="400" fill="#489392" letter-spacing="6">data</text>
-    </svg>
