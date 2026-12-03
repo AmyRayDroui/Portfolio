@@ -15,9 +15,6 @@ import {
   FlowArrowIcon,
   PlugsConnectedIcon,
   RobotIcon,
-  CompassToolIcon,
-  GitPullRequestIcon,
-  RocketLaunchIcon,
   GraduationCapIcon,
   ChalkboardTeacherIcon,
 } from "@phosphor-icons/react/ssr";
@@ -111,12 +108,6 @@ export const strengthIcons: Record<
   quality: FlowArrowIcon,
   integrations: PlugsConnectedIcon,
   ai: RobotIcon,
-};
-
-export const stepIcons: Record<keyof M["process"]["steps"], PhosphorIcon> = {
-  plan: CompassToolIcon,
-  build: GitPullRequestIcon,
-  ship: RocketLaunchIcon,
 };
 
 export const extraIcons: Record<keyof M["experience"]["extras"], PhosphorIcon> =

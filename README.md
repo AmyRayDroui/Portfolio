@@ -14,7 +14,7 @@ Live at https://amyraydroui.github.io/Portfolio/
 ## Editing the text
 
 All copy on the site lives in **`messages/en.json`**, grouped by section (hero, about,
-strengths, projects, process, experience, stack, FAQ, contact, footer, privacy, 404).
+strengths, projects, experience, stack, FAQ, contact, footer, privacy, 404).
 Message keys are type checked, so a typo in a component fails the build.
 
 - Rich text tags: `<b>bold</b>`, `<email>…</email>`, `<phone>…</phone>`, `<github>…</github>`,
