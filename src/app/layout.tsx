@@ -9,20 +9,36 @@ import { Starfield } from "@/components/starfield";
 import { RevealObserver } from "@/components/reveal-observer";
 import galaxySmall from "@/assets/galaxy-sm.jpg";
 
+// Canonical URLs always point at the production domain, so mirrors (GitHub Pages) don't compete with it.
+const SITE = "https://amyraydroui.com";
+
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("meta");
   return {
     metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL!),
     title: t("title"),
     description: t("description"),
-    authors: [{ name: t("name") }],
+    keywords: t("keywords"),
+    authors: [{ name: t("name"), url: SITE }],
+    creator: t("name"),
+    alternates: { canonical: `${SITE}/` },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
+    },
     openGraph: {
       type: "profile",
+      url: `${SITE}/`,
+      siteName: t("name"),
+      locale: "en_US",
+      firstName: "Amy",
+      lastName: "Ray Droui",
       title: t("ogTitle"),
       description: t("ogDescription"),
       images: [{ url: galaxySmall.src, width: galaxySmall.width, height: galaxySmall.height, alt: t("ogImageAlt") }],
     },
-    twitter: { card: "summary_large_image" },
+    twitter: { card: "summary_large_image", title: t("ogTitle"), description: t("ogDescription") },
   };
 }
 

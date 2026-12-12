@@ -9,7 +9,11 @@ import { richAt } from "@/lib/rich-tags";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("privacy");
-  return { title: t("title"), description: t("description") };
+  return {
+    title: t("title"),
+    description: t("description"),
+    alternates: { canonical: "https://amyraydroui.com/privacy/" },
+  };
 }
 
 export default function PrivacyPage() {
