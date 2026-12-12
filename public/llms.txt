@@ -1,0 +1,21 @@
+# Amy Ray Droui
+
+> Fullstack developer in Haifa, Israel with 6 years of experience in React, Next.js, Node.js and NestJS. Lead Application Developer at Maris Data, building map and data heavy web products. Speaks English, Hebrew and Russian.
+
+## Pages
+
+- [Portfolio](https://amyraydroui.com/): About, strengths, projects, experience, tech stack, FAQ and contact details.
+- [Privacy and terms](https://amyraydroui.com/privacy/): How the site handles data.
+
+## Projects
+
+- [News Explorer](https://news.amyraydroui.com/): Full-stack news search and saved-articles app.
+- [Antiquities Map](https://antiquities.amyraydroui.com/): Interactive historical map.
+- [Around US](https://around.amyraydroui.com/): Full-stack social photo-sharing app.
+- [Family Protection](https://family.amyraydroui.com/): Family safety web app.
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/amy-ray-droui-webdeveloper/)
+- [GitHub](https://github.com/AmyRayDroui)
+- [CV (PDF)](https://amyraydroui.com/Amy-Ray-Droui-CV.pdf)
