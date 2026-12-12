@@ -61,7 +61,7 @@
   },
   "about": {
     "eyebrow": "About me",
-    "title": "Hi, I'm Amy",
+    "title": "Hi, I'm Amy, a fullstack developer",
     "paragraphs": [
       "I'm a fullstack developer based in Haifa, Israel, with 6 years of experience working across the stack.",
       "I work well both in a team and on my own, in the office and remotely. I'm a curious person who always looks for new things to learn."
@@ -89,7 +89,7 @@
   },
   "strengths": {
     "eyebrow": "Strengths",
-    "title": "One developer to cover the full stack",
+    "title": "One fullstack developer to cover the whole stack",
     "intro": "Steward every project wholistically, from end to end.",
     "items": {
       "ownership": {
@@ -120,7 +120,7 @@
   },
   "projects": {
     "eyebrow": "Portfolio",
-    "title": "Live projects you can review right now",
+    "title": "Live React and Node.js projects you can review right now",
     "intro": "Personal fullstack builds with working demos and open source code on GitHub.",
     "items": {
       "newsExplorer": {
@@ -218,7 +218,7 @@
   },
   "stack": {
     "eyebrow": "Stack",
-    "title": "The tools I use in production",
+    "title": "The React, Node.js and TypeScript tools I use in production",
     "groups": {
       "frontend": {
         "name": "Frontend",
