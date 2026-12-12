@@ -40,7 +40,7 @@ function ProjectCard({ id }: { id: keyof typeof projectLinks }) {
           alt={t(`${id}.imageAlt`)}
           sizes="(min-width: 900px) 640px, 100vw"
           className="aspect-[16/10] rounded-lg"
-          imgClassName="object-top motion-safe:group-hover:scale-[1.02]"
+          imgClassName="object-top-left motion-safe:group-hover:scale-[1.02]"
         />
       </a>
       <div>

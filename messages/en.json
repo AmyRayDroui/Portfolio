@@ -128,6 +128,12 @@
         "imageAlt": "News Explorer home page with a search bar for news topics",
         "tags": ["React", "Express", "MongoDB"]
       },
+      "antiquitiesMap": {
+        "name": "Antiquities Map",
+        "description": "An interactive map of the land's archaeological sites, era by era, with a timeline to travel from the Bronze Age to the Ottoman period and see each era's sites and borders.",
+        "imageAlt": "Antiquities Map showing Iron Age sites and kingdom borders on a parchment style map, with an era timeline below",
+        "tags": ["Next.js", "TypeScript", "MapLibre"]
+      },
       "aroundUs": {
         "name": "Around the US",
         "description": "Share your photos and like other people's, with registration and authorization handled by its own backend.",

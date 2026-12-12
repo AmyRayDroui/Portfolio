@@ -62,6 +62,7 @@ import {
 import type messages from "../../messages/en.json";
 
 import newsExplorer from "@/assets/news-explorer.jpg";
+import antiquitiesMap from "@/assets/antiquities-map.jpg";
 import aroundUs from "@/assets/around-us.jpg";
 import familyProtection from "@/assets/family-protection.jpg";
 
@@ -124,6 +125,11 @@ export const projectLinks: Record<
     url: "https://news.amyraydroui.com/",
     code: "https://github.com/AmyRayDroui/news-explorer-frontend",
     image: newsExplorer,
+  },
+  antiquitiesMap: {
+    url: "https://antiquities.amyraydroui.com/",
+    code: "https://github.com/AmyRayDroui/historical-map",
+    image: antiquitiesMap,
   },
   aroundUs: {
     url: "https://around.amyraydroui.com/",
