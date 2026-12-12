@@ -1,13 +1,13 @@
 {
   "meta": {
-    "title": "Amy Ray Droui · Fullstack React & Node.js Developer, Haifa",
-    "description": "Fullstack developer in Haifa with 6 years in React, Next.js, Node.js and NestJS. Lead developer at Maris Data, building map and data heavy web apps.",
+    "title": "Amy Ray Droui · Fullstack React & Node.js Developer",
+    "description": "Fullstack developer with 6 years in React, Next.js, Node.js and NestJS. Lead developer at Maris Data, building map and data heavy web apps.",
     "ogTitle": "Amy Ray Droui · Fullstack Developer",
     "ogDescription": "I own the whole product, from the database to the dashboard. 6 years across React, Node.js, maps, data and cloud.",
     "ogImageAlt": "A starry purple night sky over dark mountains",
     "name": "Amy Ray Droui",
     "jobTitle": "Fullstack Developer",
-    "keywords": "Fullstack developer, React developer, Next.js developer, Node.js developer, NestJS, TypeScript, Mapbox, Haifa, Israel",
+    "keywords": "Fullstack developer, React developer, Next.js developer, Node.js developer, NestJS, TypeScript, Mapbox, Israel",
     "employer": "Maris Data",
     "location": "Haifa, IL",
     "languages": ["English", "Hebrew", "Russian"]

@@ -1,6 +1,6 @@
 # Amy Ray Droui
 
-> Fullstack developer in Haifa, Israel with 6 years of experience in React, Next.js, Node.js and NestJS. Lead Application Developer at Maris Data, building map and data heavy web products. Speaks English, Hebrew and Russian.
+> Fullstack developer with 6 years of experience in React, Next.js, Node.js and NestJS. Lead Application Developer at Maris Data, building map and data heavy web products. Speaks English, Hebrew and Russian.
 
 ## Pages
 

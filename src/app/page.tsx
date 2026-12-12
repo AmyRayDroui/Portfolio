@@ -25,7 +25,6 @@ export default function Home() {
     worksFor: { "@type": "Organization", name: t("employer") },
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Haifa",
       addressCountry: "IL",
     },
     email: `mailto:${contact.email}`,
